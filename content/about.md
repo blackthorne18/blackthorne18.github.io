@@ -7,9 +7,11 @@ permalink: /about
 
 # My Backstory
 
-I am an evolutionary biologist, currently at the University of Liverpool working on my PhD. My primary scientific interest is in the evolution of mobile genetic elements. I used computational methods to study transposable elements in bacterial genomes during my master's thesis with Dr. Frederic Bertels. Through this project, I learnt all the bioinformatics and coding tools on the job while also learning to and writing my own custom bioinformatics programs to analyse my data. I have studied three way interactions between a predatory bacteria, prey bacteria and an antibiotic (abiotic factor) selection pressure where I learnt to design, conduct and analyse long term evolution experiments and handling and managing large scale projects. Now during my PhD I am studying the bacterial host range of megaplasmids and the factors that can restrict plasmid conjugation. Hopefully I will get to work on phages in the future and complete the set of mobile genetic elements on my resume.
+I grew up in the cheerful, welcoming neighbourhoods of South Bengaluru, where cricket, books, and role-playing-games shaped my childhood. I spent thirteen years at Kumaran Group of Institutions, a place that shaped my education and sense of curiosity. Joining IISER to study science began a new chapter, one that turned my interest in the natural world into a career in evolutionary biology. 
 
-While I am not in the lab checking in on how my bacteria are getting along, or writing code to analyse my results, I am likely running in the park listening to my podcast of the week or exploring new worlds in my latest video game. I am always eager to talk about books in the fantasy genre, story-based RPG games - both video games and table top games. 
- 
+I am now a PhD researcher at the University of Liverpool, investigating the bacterial host range of megaplasmids and the genetic ad ecological factors that constrain conjugative transfer. My broader interest lies in mobile genetic elements and their role in bacterial evolution and adaptation. I developed computational and bioinformatics skills during my masters research studying transposable elements in bacteria. I later gained experience in studying evolution through work on interactions in a tripartite community of predator and prey bacteria and antibiotic sleection. I am interesting integrating genomics, and modelling with experimental microbiology to understand how mobile genetic elements shape bacterial diversity.
+
+Outside the lab, I still like talking about science and always have time for new and exciting public engagement opportunities. I rotate hobbies often, going from learning chess, teaching myself to code, folding origami dragons,and briefly entertaining a career as a podcast host. Now I mostly find myself reading fantasy, playing video games or tabletop RPGs, while going for a run with a podcast on, or crafting new stories in Dungeons & Dragons.
+
 <br>
 <br>
