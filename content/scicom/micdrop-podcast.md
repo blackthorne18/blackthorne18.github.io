@@ -12,11 +12,9 @@ Here's the episode that kicked things off.
 <div style="display:grid;place-items:center;">
     <iframe
       style="border-radius:12px"
-      src="https://open.spotify.com/episode/003t5TpQEJXf3kq4aK2KQK"
-      width="315"
-      height="560"
-      frameborder="0"
-      allowfullscreen=""
+      src="https://open.spotify.com/embed/episode/003t5TpQEJXf3kq4aK2KQK"
+      width="560" height="315"
+      frameborder="0" allowfullscreen
       allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
       loading="lazy"></iframe>
 </div>
